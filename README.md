@@ -1,6 +1,6 @@
 # pedro.dev
 
-Portfólio estático de Pedro Vinicius do Nascimento Silva, desenvolvido em HTML, CSS e JavaScript sem dependências de build ou servidor. A interface combina uma linguagem editorial inspirada em caderno de laboratório com a identidade azul da seção Porto.
+Portfólio estático de Pedro Vinicius do Nascimento Silva, desenvolvido em HTML, CSS e JavaScript sem dependências de build ou servidor. A interface combina a paleta violeta global e a identidade azul dedicada da seção Porto com uma camada Webcore/Dreamcore: janelas retrô, atalhos de desktop e barra de tarefas.
 
 ## Publicação no GitHub Pages
 
@@ -8,7 +8,7 @@ Portfólio estático de Pedro Vinicius do Nascimento Silva, desenvolvido em HTML
 2. Em **Pages**, selecione a branch de publicação e a pasta raiz (`/`).
 3. Salve. O GitHub Pages publicará o `index.html` diretamente.
 
-O site usa caminhos relativos e âncoras na própria página, então funciona tanto em um domínio de usuário quanto em uma subpasta de repositório. Os estilos ficam em `styles.css`; Newsreader e Poppins são carregadas do Google Fonts, com fontes de sistema como alternativa caso o serviço esteja indisponível.
+O site usa caminhos relativos e âncoras na própria página, então funciona tanto em um domínio de usuário quanto em uma subpasta de repositório. Os estilos ficam em `styles.css`; Poppins é carregada do Google Fonts, com fonte sans-serif de sistema como alternativa caso o serviço esteja indisponível. As imagens dos projetos ficam em `assets/`. Os efeitos sonoros sintetizados via Web Audio começam desligados e só são ativados por escolha da pessoa visitante.
 
 ## Atualização de conteúdo
 
