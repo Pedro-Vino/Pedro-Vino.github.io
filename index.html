@@ -1,247 +1,289 @@
 <!doctype html>
-<html lang="pt-BR">
+<html lang="pt-BR" data-tema="escuro">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0a0047">
-  <meta name="description" content="Portfólio de Pedro Vinicius do Nascimento Silva, profissional de desenvolvimento full stack e engenharia de software.">
+  <meta name="description" content="Portfólio de Pedro Vinicius do Nascimento Silva — Desenvolvimento Full Stack e Engenharia de Software.">
   <title>Pedro Vinicius — Desenvolvimento Full Stack</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&amp;family=VT323&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=VT323&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="./styles.css">
 </head>
 <body>
   <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
   <svg class="icon-library" aria-hidden="true" focusable="false">
-    <symbol id="icon-start" viewBox="0 0 16 16"><path fill="currentColor" d="M1 1h6v6H1zM9 1h6v6H9zM1 9h6v6H1zM9 9h6v6H9z"/></symbol>
     <symbol id="icon-home" viewBox="0 0 16 16"><path fill="currentColor" d="M1 7 8 1l7 6v8H9v-5H6v5H1z"/></symbol>
-    <symbol id="icon-folder" viewBox="0 0 16 16"><path fill="#e7e033" d="M1 3h5l2 2h7v9H1z"/><path fill="currentColor" d="M1 5h14l-2 8H1z"/></symbol>
-    <symbol id="icon-porto" viewBox="0 0 16 16"><path fill="currentColor" d="M2 1h12v14H2z"/><path fill="#66cafc" d="M4 3h8v2H4zm0 4h3v5H4zm5 0h3v2H9zm0 3h3v2H9z"/></symbol>
-    <symbol id="icon-code" viewBox="0 0 16 16"><path fill="currentColor" d="M1 2h14v12H1z"/><path fill="#b3e4fd" d="m6 5-3 3 3 3 1-1-2-2 2-2zm4 0-1 1 2 2-2 2 1 1 3-3z"/></symbol>
-    <symbol id="icon-stack" viewBox="0 0 16 16"><path fill="currentColor" d="m8 1 7 4-7 4-7-4zm-7 7 7 4 7-4v2l-7 4-7-4zm0-3 7 4 7-4v2l-7 4-7-4z"/></symbol>
-    <symbol id="icon-mail" viewBox="0 0 16 16"><path fill="currentColor" d="M1 3h14v10H1z"/><path fill="#b3e4fd" d="m2 4 6 5 6-5v2l-6 5-6-5z"/></symbol>
+    <symbol id="icon-folder" viewBox="0 0 16 16"><path fill="currentColor" d="M1 3h5l2 2h7v9H1z"/><path fill="#ffd84d" d="M1 5h14l-2 8H1z"/></symbol>
+    <symbol id="icon-code" viewBox="0 0 16 16"><path fill="currentColor" d="M2 2h12v12H2z"/><path fill="#0a0047" d="m6 5-3 3 3 3 1-1-2-2 2-2zm4 0-1 1 2 2-2 2 1 1 3-3z"/></symbol>
+    <symbol id="icon-briefcase" viewBox="0 0 16 16"><path fill="currentColor" d="M5 2h6l1 2h3v10H1V4h3zm1 0v2h4V2zM1 7h14v2H1z"/></symbol>
+    <symbol id="icon-mail" viewBox="0 0 16 16"><path fill="currentColor" d="M1 3h14v10H1zm1 1 6 5 6-5z"/></symbol>
     <symbol id="icon-modem" viewBox="0 0 16 16"><path fill="currentColor" d="M1 5h14v9H1zM3 2h2v2H3zm4-1h2v3H7zm4 1h2v2h-2z"/><path fill="#2ccc6e" d="M3 7h2v2H3zm4 0h2v2H7zm4 0h2v2h-2z"/></symbol>
+    <symbol id="icon-start" viewBox="0 0 16 16"><path fill="currentColor" d="M1 1h6v6H1zm8 0h6v6H9zM1 9h6v6H1zm8 0h6v6H9z"/></symbol>
   </svg>
+
   <div class="dreamscape" aria-hidden="true">
-    <span class="dream-cloud dream-cloud-one"></span><span class="dream-cloud dream-cloud-two"></span>
-    <i class="pixel-star star-one"></i><i class="pixel-star star-two"></i>
-    <i class="pixel-star star-three"></i><i class="pixel-star star-four"></i>
+    <div class="dream-glow"></div><div class="dream-cloud cloud-one"></div>
+    <div class="dream-cloud cloud-two"></div><div class="dream-stars"></div>
+    <div class="dream-grid"></div>
   </div>
+  <div class="reading-progress" aria-hidden="true"></div>
+
   <header class="site-header">
-    <div class="container nav-shell">
+    <div class="nav-shell">
       <a class="brand" href="#inicio" aria-label="pedro.dev — início">pedro<span>.dev</span></a>
-      <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="primary-nav">
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Abrir navegação">
         <span></span><span></span><span></span>
       </button>
       <nav class="primary-nav" id="primary-nav" aria-label="Navegação principal">
-        <a href="#sobre">Sobre &amp; Formação</a>
-        <a href="#porto">Atuação na Porto</a>
-        <a href="#projetos">Projetos</a>
-        <a href="#stack">Stack</a>
-        <a href="#contato">Contato</a>
+        <a href="#sobre">Sobre &amp; Formação</a><a href="#porto">Atuação na Porto</a>
+        <a href="#projetos">Projetos</a><a href="#stack">Stack</a><a href="#contato">Contato</a>
       </nav>
       <div class="nav-actions">
         <button class="theme-toggle" type="button" aria-label="Mudar para tema claro">
-          <span class="theme-icon" aria-hidden="true">☼</span>
-          <span class="theme-label">Tema claro</span>
+          <span class="theme-icon" aria-hidden="true">☼</span><span class="theme-label">Tema claro</span>
+        </button>
+        <button class="nav-sfx-toggle" type="button" aria-pressed="false" aria-label="Ativar sons retrô">
+          <span aria-hidden="true">♪</span><span class="nav-sfx-label">SFX: OFF</span>
         </button>
         <a class="resume-link" href="mailto:pedro.vinisillva@gmail.com?subject=Solicita%C3%A7%C3%A3o%20de%20curr%C3%ADculo" aria-label="Solicitar currículo por e-mail">
-          ↗ <span>Currículo</span>
+          <span aria-hidden="true">↗</span><span>Currículo</span>
         </a>
       </div>
     </div>
   </header>
 
-  <main id="conteudo">
-    <section class="hero container retro-window" id="inicio" aria-labelledby="hero-title">
+  <main id="conteudo" tabindex="-1">
+    <section class="os-window hero window-entered" id="inicio" aria-labelledby="hero-title">
       <div class="window-titlebar">
-        <svg class="window-app-icon" aria-hidden="true"><use href="#icon-home"></use></svg>
-        <span class="window-file">welcome.exe</span>
-        <span class="window-state" aria-live="polite"></span>
+        <svg aria-hidden="true"><use href="#icon-home"></use></svg><span class="window-file">welcome.exe</span><span class="window-state" aria-live="polite"></span>
         <div class="window-controls" aria-label="Controles da janela">
-          <button class="window-control" type="button" data-window-action="minimize" data-window-target="inicio" aria-label="Minimizar welcome.exe">_</button>
-          <button class="window-control" type="button" data-window-action="maximize" data-window-target="inicio" aria-label="Maximizar welcome.exe">□</button>
-          <button class="window-control window-close" type="button" data-window-action="close" data-window-target="inicio" aria-label="Fechar welcome.exe">×</button>
+          <button class="window-control" type="button" data-window-action="minimize" aria-label="Minimizar welcome.exe">_</button>
+          <button class="window-control" type="button" data-window-action="maximize" aria-label="Maximizar welcome.exe" aria-pressed="false">□</button>
+          <button class="window-control window-close" type="button" data-window-action="close" aria-label="Fechar welcome.exe">×</button>
         </div>
       </div>
-      <div class="window-body hero-layout">
+      <div class="window-body hero-body">
         <nav class="desktop-shortcuts" aria-label="Atalhos da área de trabalho">
           <a class="desktop-shortcut" href="#sobre"><svg aria-hidden="true"><use href="#icon-folder"></use></svg><span>sobre_mim.sys</span></a>
-          <a class="desktop-shortcut" href="#porto"><svg aria-hidden="true"><use href="#icon-porto"></use></svg><span>porto.exe</span></a>
+          <a class="desktop-shortcut" href="#porto"><svg aria-hidden="true"><use href="#icon-briefcase"></use></svg><span>porto.exe</span></a>
           <a class="desktop-shortcut" href="#projetos"><svg aria-hidden="true"><use href="#icon-code"></use></svg><span>projetos</span></a>
-          <a class="desktop-shortcut" href="#stack"><svg aria-hidden="true"><use href="#icon-stack"></use></svg><span>stack.sys</span></a>
+          <a class="desktop-shortcut" href="#stack"><svg aria-hidden="true"><use href="#icon-folder"></use></svg><span>stack.sys</span></a>
           <a class="desktop-shortcut" href="#contato"><svg aria-hidden="true"><use href="#icon-mail"></use></svg><span>contato.msg</span></a>
         </nav>
-        <div class="hero-intro">
-          <p class="eyebrow">Portfólio · Barueri, SP</p>
-          <h1 id="hero-title">Desenvolvimento <span>Full Stack</span> &amp; Engenharia de Software</h1>
-          <p class="hero-copy">Transformo problemas em soluções de ponta a ponta: da modelagem e das regras de negócio a experiências digitais claras, confiáveis e bem construídas.</p>
-          <div class="hero-actions">
-            <a class="button button-primary" href="#projetos">Ver projetos <span aria-hidden="true">↘</span></a>
-            <a class="button button-secondary" href="#contato">Entrar em contato</a>
-          </div>
-        </div>
-        <div class="hero-art" aria-label="Ilustração de código e desenvolvimento de software">
-          <div class="code-card" aria-hidden="true">
-            <div class="code-card-top">
-              <span class="window-dot"></span><span class="window-dot"></span><span class="window-dot"></span>
-              <span class="code-label">pedro.dev / perfil</span>
-            </div>
-            <div class="code-lines">
-              <p><span class="code-key">const</span> <span class="code-name">engenharia</span> = {</p>
-              <p>&nbsp;&nbsp;visao: <span class="code-value">"ponta a ponta"</span>,</p>
-              <p>&nbsp;&nbsp;foco: <span class="code-value">"software confiável"</span>,</p>
-              <p>&nbsp;&nbsp;pratica: <span class="code-value">"aprender e entregar"</span></p>
-              <p>};</p>
+        <div class="hero-layout">
+          <div class="hero-intro">
+            <p class="eyebrow">Portfólio <span>·</span> Barueri, SP</p>
+            <h1 id="hero-title">Desenvolvimento <span>Full Stack</span> &amp; Engenharia de Software</h1>
+            <p class="hero-copy">Transformo problemas em soluções de ponta a ponta: da modelagem e das regras de negócio a experiências digitais claras, confiáveis e bem construídas.</p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="#projetos">Ver projetos <span aria-hidden="true">↘</span></a>
+              <a class="button button-secondary" href="#contato">Entrar em contato</a>
             </div>
           </div>
-          <span class="float-tag float-tag-one">Full stack</span>
-          <span class="float-tag float-tag-two">Engenharia de software</span>
+          <div class="hero-art" role="img" aria-label="Ilustração de código e desenvolvimento de software">
+            <div class="art-window">
+              <div class="art-title"><span class="mini-lights" aria-hidden="true">● ● ●</span><span>pedro.dev / perfil</span></div>
+              <code><span>const</span> engenharia = {<br>
+                &nbsp;&nbsp;visao: <b>"ponta a ponta"</b>,<br>
+                &nbsp;&nbsp;foco: <b>"software confiável"</b>,<br>
+                &nbsp;&nbsp;pratica: <b>"aprender e entregar"</b><br>};</code>
+            </div>
+            <span class="float-tag tag-stack">● Full stack</span><span class="float-tag tag-engineering">✦ Engenharia de software</span>
+          </div>
         </div>
       </div>
     </section>
 
-    <section class="section container retro-window" id="sobre" aria-labelledby="about-title">
+    <section class="os-window section" id="sobre" aria-labelledby="about-title">
       <div class="window-titlebar">
-        <svg class="window-app-icon" aria-hidden="true"><use href="#icon-folder"></use></svg>
-        <span class="window-file">sobre_mim.sys</span>
-        <span class="window-state" aria-live="polite"></span>
+        <svg aria-hidden="true"><use href="#icon-folder"></use></svg><span class="window-file">sobre_mim.sys</span><span class="window-state" aria-live="polite"></span>
         <div class="window-controls" aria-label="Controles da janela">
-          <button class="window-control" type="button" data-window-action="minimize" data-window-target="sobre" aria-label="Minimizar sobre_mim.sys">_</button>
-          <button class="window-control" type="button" data-window-action="maximize" data-window-target="sobre" aria-label="Maximizar sobre_mim.sys">□</button>
-          <button class="window-control window-close" type="button" data-window-action="close" data-window-target="sobre" aria-label="Fechar sobre_mim.sys">×</button>
+          <button class="window-control" type="button" data-window-action="minimize" aria-label="Minimizar sobre_mim.sys">_</button>
+          <button class="window-control" type="button" data-window-action="maximize" aria-label="Maximizar sobre_mim.sys" aria-pressed="false">□</button>
+          <button class="window-control window-close" type="button" data-window-action="close" aria-label="Fechar sobre_mim.sys">×</button>
         </div>
       </div>
       <div class="window-body">
-        <div class="section-heading">
-          <p class="eyebrow">Sobre &amp; formação</p>
-          <h2 id="about-title">Uma trajetória construída com curiosidade e prática.</h2>
+        <header class="section-heading">
+          <p class="eyebrow">Sobre &amp; formação</p><h2 id="about-title">Uma trajetória construída com curiosidade e prática.</h2>
           <p>Da formação técnica aos projetos de software, busco unir fundamento, colaboração e atenção ao que realmente precisa ser resolvido.</p>
-        </div>
+        </header>
         <div class="about-grid">
           <article class="about-card">
-            <span class="location-tag">Barueri · São Paulo</span>
+            <span class="location-label">Barueri · São Paulo</span>
             <h3>Olá, sou Pedro Vinicius.</h3>
             <p>Pedro Vinicius do Nascimento Silva é profissional de tecnologia com foco em desenvolvimento full stack e engenharia de software. Minha trajetória começou no curso Técnico em Informática para Internet da FIEB / ITB Brasílio Flores de Azevedo, onde desenvolvi bases em programação web, interface, dados e segurança.</p>
             <p>Também inclui estudos em Desenvolvimento de Software Multiplataforma na Fatec Osasco e uma base em Ciência da Computação na UNINOVE. Gosto de entender requisitos, pensar em arquitetura limpa e entregar software confiável, com cuidado da lógica à experiência de uso.</p>
           </article>
-          <div class="credential-list" id="credentials-list" aria-label="Formações e certificados"></div>
+          <div class="credentials">
+            <h3 class="subheading">Formações e certificados <span>· 05 arquivos</span></h3>
+            <article class="credential-card">
+              <span class="credential-meta">Concluído em dezembro de 2025 · Diploma emitido em abril de 2026</span>
+              <h4>Diploma — Técnico em Informática para Internet</h4>
+              <p>FIEB / ITB Brasílio Flores de Azevedo · Unidade Jardim Belval</p>
+              <p>Formação em programação web, front-end, banco de dados, usabilidade e segurança web.</p>
+              <span class="validation-code">Código de validação: DD-F7A9-C35C-28BF-DD1E</span>
+            </article>
+            <article class="credential-card">
+              <span class="credential-meta">160 horas · junho de 2026</span>
+              <h4>Certificado — Bootcamp do Programa de Formação da TI</h4>
+              <p>SoulCode Academy</p><p>Python, estruturas de dados, automação, manipulação de arquivos, SQL/MySQL e projeto prático com CRUD e modelagem de dados.</p>
+            </article>
+            <article class="credential-card">
+              <span class="credential-meta">40 horas · outubro de 2026</span>
+              <h4>Certificado — Banco de Dados</h4>
+              <p>IFSul — Instituto Federal Sul-rio-grandense · Plataforma +IFSUL</p><p>Modelagem conceitual e lógica, relacionamentos 1:1, 1:n e n:n, SQL e PostgreSQL.</p>
+            </article>
+            <article class="credential-card">
+              <span class="credential-meta">Emitido em setembro de 2026</span>
+              <h4>Statement of Achievement — C++ Essentials 1</h4>
+              <p>Cisco Networking Academy &amp; OpenEDG C++ Institute</p><p>Fundamentos de programação, sintaxe, semântica e implementação em C++.</p>
+            </article>
+            <article class="credential-card">
+              <span class="credential-meta">4 horas · maio de 2025</span>
+              <h4>Certificado — Workshop “Web@! - Academia de Web Design”</h4>
+              <p>ITB Jardim Belval / FIEB</p><p>Workshop de introdução e prática em web design.</p>
+            </article>
+          </div>
         </div>
       </div>
     </section>
 
-    <section class="section container porto-section retro-window" id="porto" aria-labelledby="porto-title">
+    <section class="os-window section porto-window" id="porto" aria-labelledby="porto-title">
       <div class="window-titlebar porto-titlebar">
-        <svg class="window-app-icon" aria-hidden="true"><use href="#icon-porto"></use></svg>
-        <span class="window-file">porto_system.exe</span>
-        <span class="window-state" aria-live="polite"></span>
+        <svg aria-hidden="true"><use href="#icon-briefcase"></use></svg><span class="window-file">porto_system.exe</span><span class="window-state" aria-live="polite"></span>
         <div class="window-controls" aria-label="Controles da janela">
-          <button class="window-control" type="button" data-window-action="minimize" data-window-target="porto" aria-label="Minimizar porto_system.exe">_</button>
-          <button class="window-control" type="button" data-window-action="maximize" data-window-target="porto" aria-label="Maximizar porto_system.exe">□</button>
-          <button class="window-control window-close" type="button" data-window-action="close" data-window-target="porto" aria-label="Fechar porto_system.exe">×</button>
+          <button class="window-control" type="button" data-window-action="minimize" aria-label="Minimizar porto_system.exe">_</button>
+          <button class="window-control" type="button" data-window-action="maximize" aria-label="Maximizar porto_system.exe" aria-pressed="false">□</button>
+          <button class="window-control window-close" type="button" data-window-action="close" aria-label="Fechar porto_system.exe">×</button>
         </div>
       </div>
-      <div class="window-body porto-content">
-        <div>
-          <p class="eyebrow">Atuação atual</p>
-          <h2 id="porto-title">Analista de TI na Porto</h2>
-          <p>Atuo com desenvolvimento de software, contribuindo em soluções com Java, Spring Boot e Angular, além de utilizar Python e JavaScript. Trabalho com foco em colaboração, qualidade técnica e evolução contínua, sem expor informações internas ou confidenciais.</p>
-          <p>Meu ingresso aconteceu pelo Programa de Formação da TI da Porto, uma iniciativa gratuita que já formou cerca de 500 profissionais em 18 edições.</p>
-          <div class="porto-skills" aria-label="Tecnologias utilizadas">
-            <span>Java</span><span>Spring Boot</span><span>Angular</span><span>Python</span><span>JavaScript</span>
+      <div class="window-body porto-body">
+        <div class="porto-content">
+          <div>
+            <p class="eyebrow porto-eyebrow">Atuação atual</p><h2 id="porto-title">Analista de TI na Porto</h2>
+            <p>Atuo com desenvolvimento de software, contribuindo em soluções com Java, Spring Boot e Angular, além de utilizar Python e JavaScript. Trabalho com foco em colaboração, qualidade técnica e evolução contínua, sem expor informações internas ou confidenciais.</p>
+            <p>Meu ingresso aconteceu pelo Programa de Formação da TI da Porto, uma iniciativa gratuita que já formou cerca de 500 profissionais em 18 edições.</p>
+            <div class="porto-tech" aria-label="Tecnologias utilizadas"><span>Java</span><span>Spring Boot</span><span>Angular</span><span>Python</span><span>JavaScript</span></div>
           </div>
-        </div>
-        <div class="porto-highlights" aria-label="Destaques da atuação">
-          <div class="porto-highlight">
-            <strong>Desenvolvimento</strong>
-            <span>Construção e evolução de software</span>
-          </div>
-          <div class="porto-highlight">
-            <strong>Programa de Formação da TI</strong>
-            <span>Formação gratuita com foco em tecnologia</span>
-          </div>
-          <div class="porto-highlight">
-            <strong>Aprendizado contínuo</strong>
-            <span>Prática, colaboração e qualidade de entrega</span>
+          <div class="porto-panel" aria-label="Destaques da atuação">
+            <div class="porto-grid-glow" aria-hidden="true"></div>
+            <div class="porto-stat"><span class="stat-mark">01</span><div><strong>Desenvolvimento</strong><span>Construção e evolução de software</span></div></div>
+            <div class="porto-stat"><span class="stat-mark green">02</span><div><strong>Programa de Formação da TI</strong><span>Formação gratuita com foco em tecnologia</span></div></div>
+            <div class="porto-stat"><span class="stat-mark yellow">03</span><div><strong>Aprendizado contínuo</strong><span>Prática, colaboração e qualidade de entrega</span></div></div>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="section container retro-window" id="projetos" aria-labelledby="projects-title">
+    <section class="os-window section" id="projetos" aria-labelledby="projects-title">
       <div class="window-titlebar">
-        <svg class="window-app-icon" aria-hidden="true"><use href="#icon-code"></use></svg>
-        <span class="window-file">projetos/</span>
-        <span class="window-state" aria-live="polite"></span>
+        <svg aria-hidden="true"><use href="#icon-code"></use></svg><span class="window-file">projetos/</span><span class="window-state" aria-live="polite"></span>
         <div class="window-controls" aria-label="Controles da janela">
-          <button class="window-control" type="button" data-window-action="minimize" data-window-target="projetos" aria-label="Minimizar projetos">_</button>
-          <button class="window-control" type="button" data-window-action="maximize" data-window-target="projetos" aria-label="Maximizar projetos">□</button>
-          <button class="window-control window-close" type="button" data-window-action="close" data-window-target="projetos" aria-label="Fechar projetos">×</button>
+          <button class="window-control" type="button" data-window-action="minimize" aria-label="Minimizar projetos">_</button>
+          <button class="window-control" type="button" data-window-action="maximize" aria-label="Maximizar projetos" aria-pressed="false">□</button>
+          <button class="window-control window-close" type="button" data-window-action="close" aria-label="Fechar projetos">×</button>
         </div>
       </div>
       <div class="window-body">
-        <div class="section-heading">
-          <p class="eyebrow">Destaque técnico</p>
-          <h2 id="projects-title">Projetos que conectam necessidade e solução.</h2>
+        <header class="section-heading">
+          <p class="eyebrow">Destaque técnico</p><h2 id="projects-title">Projetos que conectam necessidade e solução.</h2>
           <p>Cada projeto é uma oportunidade para transformar requisitos em uma arquitetura prática, com decisões técnicas que atendem ao contexto.</p>
+        </header>
+        <div class="projects-grid">
+          <article class="project-card">
+            <div class="project-visual maximus-preview" aria-hidden="true">
+              <div class="mock-window"><div class="mock-toolbar"><i></i><i></i><i></i><span>maximus / painel</span></div><div class="mock-content"><div class="mock-avatar">M</div><div class="mock-lines"><b>Treino recomendado</b><span></span><span></span><span></span></div><div class="mock-chart"><i></i><i></i><i></i><i></i><i></i></div></div></div>
+              <span class="preview-caption">01 / plataforma de treino</span>
+            </div>
+            <div class="project-body">
+              <span class="project-category">Projeto de Extensão / Integrador</span><h3>Maximus Training</h3><p class="project-date">Janeiro – junho de 2026</p>
+              <div class="project-steps">
+                <div><strong>Problema</strong><p>Ajudar usuários a encontrar recomendações de treino relacionadas ao IMC e às informações cadastradas.</p></div>
+                <div><strong>Arquitetura</strong><p>Aplicação web full stack com cadastro, autenticação, validação por e-mail, sessões e persistência em MySQL.</p></div>
+                <div><strong>Resultado</strong><p>Liderança e desenvolvimento full stack, com validação de formulários, tratamento de erros e hash de senhas.</p></div>
+              </div>
+              <ul class="badge-list" aria-label="Tecnologias"><li>Node.js</li><li>Express.js</li><li>EJS</li><li>MySQL</li><li>Bcrypt</li><li>HTML/CSS</li></ul>
+            </div>
+          </article>
+          <article class="project-card">
+            <div class="project-visual oficina-preview" aria-hidden="true">
+              <div class="terminal-window"><div class="terminal-title">SISTEMA DE OFICINA V2.0</div><pre>[1] ENTRADA RÁPIDA
+[2] GERENCIAR CLIENTES
+[3] GERENCIAR ESTOQUE
+[4] ORDENS DE SERVIÇO
+[5] RELATÓRIOS
+
+Escolha a opção desejada: _</pre></div><span class="preview-caption">02 / gestão em terminal</span>
+            </div>
+            <div class="project-body">
+              <span class="project-category">Bootcamp SoulCode / Programa de Formação da TI</span><h3>Sistema de Gestão para Oficina Mecânica — CLI</h3><p class="project-date">Junho de 2026</p>
+              <div class="project-steps">
+                <div><strong>Problema</strong><p>Organizar em uma ferramenta única as rotinas de clientes, veículos, estoque, serviços, ordens de serviço e vendas.</p></div>
+                <div><strong>Arquitetura</strong><p>Aplicação CLI em equipe com Python, MySQL e SQL; POO, CRUD, validações de dados, Soft Delete e colaboração via Git/GitHub.</p></div>
+                <div><strong>Resultado</strong><p>Gestão integrada, relatórios gerenciais e de faturamento e geração de notas fiscais em .txt. Inclui validação de CPF e placas.</p></div>
+              </div>
+              <ul class="badge-list" aria-label="Tecnologias"><li>Python</li><li>MySQL</li><li>SQL</li><li>POO</li><li>CLI</li><li>Git/GitHub</li></ul>
+              <div class="project-links"><a class="project-link" href="https://github.com/Pedro-Vino/Oficina-CLI" target="_blank" rel="noopener noreferrer">Código (GitHub) <span aria-hidden="true">↗</span></a></div>
+            </div>
+          </article>
+          <article class="project-card">
+            <div class="project-visual sport-preview" aria-hidden="true">
+              <div class="sport-poster"><span>EVENTOS ESPORTIVOS</span><strong>SPORT<br>AGORA</strong><i>01 — 25</i></div><span class="preview-caption">03 / agenda esportiva</span>
+            </div>
+            <div class="project-body">
+              <span class="project-category">Conclusão Técnico FIEBtech</span><h3>SportAgora</h3><p class="project-date">Janeiro de 2023 – dezembro de 2025</p>
+              <div class="project-steps">
+                <div><strong>Problema</strong><p>Facilitar a divulgação e a participação em eventos esportivos, da inscrição à compra de ingressos.</p></div>
+                <div><strong>Arquitetura</strong><p>Plataforma web integrada a banco de dados, com eventos, inscrições, ingressos inteiros e meia-entrada e notificações por e-mail.</p></div>
+                <div><strong>Resultado</strong><p>Atuação geral no projeto, com destaque para desenvolvimento front-end, UI/UX e colaboração com Git/GitHub.</p></div>
+              </div>
+              <ul class="badge-list" aria-label="Tecnologias"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>UI/UX</li><li>Banco de Dados</li><li>Git/GitHub</li></ul>
+            </div>
+          </article>
         </div>
-        <div class="projects-grid" id="projects-grid"></div>
       </div>
     </section>
 
-    <section class="section container retro-window" id="stack" aria-labelledby="stack-title">
+    <section class="os-window section" id="stack" aria-labelledby="stack-title">
       <div class="window-titlebar">
-        <svg class="window-app-icon" aria-hidden="true"><use href="#icon-stack"></use></svg>
-        <span class="window-file">stack_monitor.sys</span>
-        <span class="window-state" aria-live="polite"></span>
+        <svg aria-hidden="true"><use href="#icon-folder"></use></svg><span class="window-file">stack_monitor.sys</span><span class="window-state" aria-live="polite"></span>
         <div class="window-controls" aria-label="Controles da janela">
-          <button class="window-control" type="button" data-window-action="minimize" data-window-target="stack" aria-label="Minimizar stack_monitor.sys">_</button>
-          <button class="window-control" type="button" data-window-action="maximize" data-window-target="stack" aria-label="Maximizar stack_monitor.sys">□</button>
-          <button class="window-control window-close" type="button" data-window-action="close" data-window-target="stack" aria-label="Fechar stack_monitor.sys">×</button>
+          <button class="window-control" type="button" data-window-action="minimize" aria-label="Minimizar stack_monitor.sys">_</button>
+          <button class="window-control" type="button" data-window-action="maximize" aria-label="Maximizar stack_monitor.sys" aria-pressed="false">□</button>
+          <button class="window-control window-close" type="button" data-window-action="close" aria-label="Fechar stack_monitor.sys">×</button>
         </div>
       </div>
       <div class="window-body">
-        <div class="section-heading">
-          <p class="eyebrow">Ferramentas do dia a dia</p>
-          <h2 id="stack-title">Stack tecnológica</h2>
-          <p>Tecnologias e ferramentas que utilizo em projetos, estudos e desenvolvimento de soluções.</p>
+        <header class="section-heading"><p class="eyebrow">Ferramentas do dia a dia</p><h2 id="stack-title">Stack tecnológica</h2><p>Tecnologias e ferramentas que utilizo em projetos, estudos e desenvolvimento de soluções.</p></header>
+        <div class="stack-grid">
+          <article class="stack-group"><span class="module-index">MÓDULO 01</span><h3>Front-end</h3><ul><li>HTML</li><li>CSS</li><li>JavaScript</li><li>TypeScript</li><li>Angular</li><li>EJS</li><li>UI/UX</li></ul></article>
+          <article class="stack-group"><span class="module-index">MÓDULO 02</span><h3>Back-end</h3><ul><li>Java</li><li>Spring Boot</li><li>Node.js</li><li>Express.js</li><li>Python</li><li>C++</li></ul></article>
+          <article class="stack-group"><span class="module-index">MÓDULO 03</span><h3>Banco de Dados</h3><ul><li>MySQL</li><li>PostgreSQL</li><li>SQL</li><li>Modelagem de dados</li></ul></article>
+          <article class="stack-group"><span class="module-index">MÓDULO 04</span><h3>Ferramentas &amp; DevOps</h3><ul><li>Git</li><li>GitHub</li><li>CLI</li><li>Bcrypt</li><li>CRUD</li></ul></article>
         </div>
-        <div class="stack-grid" id="stack-grid"></div>
       </div>
     </section>
 
-    <section class="section container contact-section retro-window" id="contato" aria-labelledby="contact-title">
+    <section class="os-window section contact-window" id="contato" aria-labelledby="contact-title">
       <div class="window-titlebar">
-        <svg class="window-app-icon" aria-hidden="true"><use href="#icon-mail"></use></svg>
-        <span class="window-file">contato.msg</span>
-        <span class="window-state" aria-live="polite"></span>
+        <svg aria-hidden="true"><use href="#icon-mail"></use></svg><span class="window-file">contato.msg</span><span class="window-state" aria-live="polite"></span>
         <div class="window-controls" aria-label="Controles da janela">
-          <button class="window-control" type="button" data-window-action="minimize" data-window-target="contato" aria-label="Minimizar contato.msg">_</button>
-          <button class="window-control" type="button" data-window-action="maximize" data-window-target="contato" aria-label="Maximizar contato.msg">□</button>
-          <button class="window-control window-close" type="button" data-window-action="close" data-window-target="contato" aria-label="Fechar contato.msg">×</button>
+          <button class="window-control" type="button" data-window-action="minimize" aria-label="Minimizar contato.msg">_</button>
+          <button class="window-control" type="button" data-window-action="maximize" aria-label="Maximizar contato.msg" aria-pressed="false">□</button>
+          <button class="window-control window-close" type="button" data-window-action="close" aria-label="Fechar contato.msg">×</button>
         </div>
       </div>
       <div class="window-body">
         <div class="contact-panel">
-          <div>
-            <p class="eyebrow">Vamos conversar</p>
-            <h2 id="contact-title">Contato</h2>
-            <p>Estou aberto a trocar ideias sobre tecnologia, desenvolvimento de software e oportunidades para construir soluções relevantes.</p>
-          </div>
+          <div><p class="eyebrow">Vamos conversar</p><h2 id="contact-title">Contato</h2><p>Estou aberto a trocar ideias sobre tecnologia, desenvolvimento de software e oportunidades para construir soluções relevantes.</p></div>
           <div class="contact-links">
-            <a class="contact-link" href="https://www.linkedin.com/in/pedro-vinicius-nascimento/" target="_blank" rel="noopener noreferrer">
-              <span>LinkedIn</span><span aria-hidden="true">↗</span>
-            </a>
-            <a class="contact-link" href="https://github.com/Pedro-Vino" target="_blank" rel="noopener noreferrer">
-              <span>GitHub</span><span aria-hidden="true">↗</span>
-            </a>
-            <div class="email-row">
-              <a class="contact-link" href="mailto:pedro.vinisillva@gmail.com"><span>pedro.vinisillva@gmail.com</span></a>
-              <button class="copy-button" type="button" aria-label="Copiar e-mail" title="Copiar e-mail">
-                <span aria-hidden="true">▢</span>
-              </button>
-            </div>
+            <a class="contact-link" href="https://www.linkedin.com/in/pedro-vinicius-nascimento/" target="_blank" rel="noopener noreferrer"><span>LinkedIn</span><span aria-hidden="true">↗</span></a>
+            <a class="contact-link" href="https://github.com/Pedro-Vino" target="_blank" rel="noopener noreferrer"><span>GitHub</span><span aria-hidden="true">↗</span></a>
+            <div class="email-row"><a class="contact-link email-address" href="mailto:pedro.vinisillva@gmail.com"><span>pedro.vinisillva@gmail.com</span><span aria-hidden="true">↗</span></a><button class="copy-button" type="button" aria-label="Copiar e-mail" title="Copiar e-mail">▢</button></div>
             <p class="copy-feedback" aria-live="polite"></p>
           </div>
         </div>
@@ -250,566 +292,48 @@
   </main>
 
   <footer class="site-footer">
-    <div class="container footer-content">
-      <p><span class="footer-brand">pedro.dev</span> · Pedro Vinicius do Nascimento Silva</p>
-      <p>Feito com propósito e cuidado. © 2026</p>
-      <div class="pixel-badges" aria-label="Badges do site">
-        <span class="pixel-badge badge-pedro">pedro.dev</span>
-        <span class="pixel-badge badge-fullstack">FULL STACK</span>
-        <span class="pixel-badge badge-code">BUILT WITH CODE</span>
-        <span class="pixel-badge badge-best">BEST VIEWED<br>IN 2026</span>
-      </div>
+    <div class="footer-content"><p class="footer-brand">pedro.dev <span>·</span> Pedro Vinicius do Nascimento Silva</p><p>Feito com propósito e cuidado. © 2026</p></div>
+    <div class="pixel-badges" aria-label="Badges do site">
+      <span class="pixel-badge badge-pedro">pedro.dev</span><span class="pixel-badge badge-stack">FULL STACK</span>
+      <span class="pixel-badge badge-code">BUILT WITH CODE</span><span class="pixel-badge badge-year">BEST VIEWED<br>IN 2026</span>
     </div>
   </footer>
 
-  <nav class="start-menu" id="start-menu" aria-label="Menu iniciar" hidden>
-    <div class="start-menu-heading">
-      <svg aria-hidden="true"><use href="#icon-start"></use></svg>
-      <strong>pedro.dev</strong>
-    </div>
-    <a href="#inicio">welcome.exe</a>
-    <a href="#sobre">sobre_mim.sys</a>
-    <a href="#porto">porto_system.exe</a>
-    <a href="#projetos">projetos/</a>
-    <a href="#stack">stack_monitor.sys</a>
-    <a href="#contato">contato.msg</a>
-    <a class="start-resume" href="mailto:pedro.vinisillva@gmail.com?subject=Solicita%C3%A7%C3%A3o%20de%20curr%C3%ADculo">Solicitar currículo</a>
+  <nav class="start-menu" id="start-menu" aria-label="Menu Iniciar" hidden>
+    <div class="start-menu-heading"><span class="start-avatar">PV</span><div><strong>pedro.dev</strong><span>Área de trabalho</span></div></div>
+    <a href="#sobre"><svg aria-hidden="true"><use href="#icon-folder"></use></svg>Sobre &amp; formação</a>
+    <a href="#porto"><svg aria-hidden="true"><use href="#icon-briefcase"></use></svg>Atuação na Porto</a>
+    <a href="#projetos"><svg aria-hidden="true"><use href="#icon-code"></use></svg>Projetos</a>
+    <a href="#stack"><svg aria-hidden="true"><use href="#icon-folder"></use></svg>Stack tecnológica</a>
+    <a href="#contato"><svg aria-hidden="true"><use href="#icon-mail"></use></svg>Contato</a>
+    <a class="start-resume" href="mailto:pedro.vinisillva@gmail.com?subject=Solicita%C3%A7%C3%A3o%20de%20curr%C3%ADculo">Solicitar currículo <span>↗</span></a>
   </nav>
-  <div class="taskbar" aria-label="Barra de tarefas">
-    <button class="start-button" type="button" aria-label="Abrir menu Iniciar" aria-expanded="false" aria-controls="start-menu">
-      <svg aria-hidden="true"><use href="#icon-start"></use></svg><span>Iniciar</span>
-    </button>
-    <nav class="task-tabs" aria-label="Janelas">
-      <button type="button" class="task-tab" data-window-target="inicio" aria-label="Abrir welcome.exe">welcome.exe</button>
-      <button type="button" class="task-tab" data-window-target="sobre" aria-label="Abrir sobre_mim.sys">sobre_mim</button>
-      <button type="button" class="task-tab" data-window-target="porto" aria-label="Abrir porto_system.exe">porto.exe</button>
-      <button type="button" class="task-tab" data-window-target="projetos" aria-label="Abrir projetos">projetos</button>
-      <button type="button" class="task-tab" data-window-target="stack" aria-label="Abrir stack_monitor.sys">stack</button>
-      <button type="button" class="task-tab" data-window-target="contato" aria-label="Abrir contato.msg">contato</button>
-    </nav>
+
+  <nav class="taskbar" aria-label="Barra de tarefas">
+    <button class="start-button" type="button" aria-label="Abrir menu Iniciar" aria-expanded="false" aria-controls="start-menu"><svg aria-hidden="true"><use href="#icon-start"></use></svg><span>Iniciar</span></button>
+    <div class="task-tabs" role="group" aria-label="Janelas">
+      <button class="task-tab" type="button" data-window-target="inicio">welcome.exe</button>
+      <button class="task-tab" type="button" data-window-target="sobre">sobre_mim</button>
+      <button class="task-tab" type="button" data-window-target="porto">porto.exe</button>
+      <button class="task-tab" type="button" data-window-target="projetos">projetos</button>
+      <button class="task-tab" type="button" data-window-target="stack">stack</button>
+      <button class="task-tab" type="button" data-window-target="contato">contato</button>
+    </div>
     <div class="system-tray">
       <span class="tray-status" aria-live="polite">Sistema pronto</span>
-      <button class="tray-button dialup-toggle" type="button" aria-label="Simular conexão discada 56k">
-        <svg aria-hidden="true"><use href="#icon-modem"></use></svg><span>56k</span>
-      </button>
+      <button class="tray-button dialup-toggle" type="button" aria-label="Simular conexão discada 56k"><svg aria-hidden="true"><use href="#icon-modem"></use></svg><span>56k</span></button>
       <button class="tray-button sfx-toggle" type="button" aria-pressed="false" aria-label="Ativar sons retrô">Som: OFF</button>
       <time class="system-clock" id="system-clock" aria-label="Relógio">00:00</time>
     </div>
-  </div>
+  </nav>
+
   <dialog class="system-dialog" id="feedback-dialog" aria-labelledby="dialog-title">
     <div class="dialog-window">
-      <div class="window-titlebar">
-        <svg class="window-app-icon" aria-hidden="true"><use href="#icon-mail"></use></svg>
-        <span class="window-file" id="dialog-title">pedro.dev — mensagem do sistema</span>
-        <button class="window-control window-close" type="button" data-dialog-close aria-label="Fechar aviso">×</button>
-      </div>
-      <div class="dialog-body">
-        <p class="dialog-message" id="dialog-message"></p>
-        <button class="button button-primary" type="button" data-dialog-close>OK</button>
-      </div>
+      <div class="window-titlebar"><svg aria-hidden="true"><use href="#icon-mail"></use></svg><span class="window-file" id="dialog-title">pedro.dev — mensagem do sistema</span><button class="window-control window-close" type="button" data-dialog-close aria-label="Fechar aviso">×</button></div>
+      <div class="dialog-body"><p class="dialog-message" id="dialog-message"></p><button class="button button-primary" type="button" data-dialog-close>OK</button></div>
     </div>
   </dialog>
+  <script src="script.js"></script>
 
-  <script>
-    const credentials = [
-      {
-        title: "Diploma — Técnico em Informática para Internet",
-        issuer: "FIEB / ITB Brasílio Flores de Azevedo · Unidade Jardim Belval",
-        meta: "Concluído em dezembro de 2025 · Diploma emitido em abril de 2026",
-        description: "Formação em programação web, front-end, banco de dados, usabilidade e segurança web.",
-        validation: "DD-F7A9-C35C-28BF-DD1E"
-      },
-      {
-        title: "Certificado — Bootcamp do Programa de Formação da TI",
-        issuer: "SoulCode Academy",
-        meta: "160 horas · junho de 2026",
-        description: "Python, estruturas de dados, automação, manipulação de arquivos, SQL/MySQL e projeto prático com CRUD e modelagem de dados."
-      },
-      {
-        title: "Certificado — Banco de Dados",
-        issuer: "IFSul — Instituto Federal Sul-rio-grandense · Plataforma +IFSUL",
-        meta: "40 horas · outubro de 2026",
-        description: "Modelagem conceitual e lógica, relacionamentos 1:1, 1:n e n:n, SQL e PostgreSQL."
-      },
-      {
-        title: "Statement of Achievement — C++ Essentials 1",
-        issuer: "Cisco Networking Academy & OpenEDG C++ Institute",
-        meta: "Emitido em setembro de 2026",
-        description: "Fundamentos de programação, sintaxe, semântica e implementação em C++."
-      },
-      {
-        title: "Certificado — Workshop “Web@! - Academia de Web Design”",
-        issuer: "ITB Jardim Belval / FIEB",
-        meta: "4 horas · maio de 2025",
-        description: "Workshop de introdução e prática em web design."
-      }
-    ];
-
-    const projects = [
-      {
-        name: "Maximus Training",
-        category: "Projeto de Extensão / Integrador",
-        date: "Janeiro – junho de 2026",
-        visual: "training",
-        image: "./assets/maximus-training-preview.png",
-        imageAlt: "Imagem de apresentação do projeto Maximus Training com miniaturas do trabalho.",
-        problem: "Ajudar usuários a encontrar recomendações de treino relacionadas ao IMC e às informações cadastradas.",
-        architecture: "Aplicação web full stack com cadastro, autenticação, validação por e-mail, sessões e persistência em MySQL.",
-        result: "Liderança e desenvolvimento full stack, com validação de formulários, tratamento de erros e hash de senhas.",
-        badges: ["Node.js", "Express.js", "EJS", "MySQL", "Bcrypt", "HTML/CSS"],
-        links: {}
-      },
-      {
-        name: "Sistema de Gestão para Oficina Mecânica — CLI",
-        category: "Bootcamp SoulCode / Programa de Formação da TI",
-        date: "Junho de 2026",
-        visual: "cli",
-        image: "./assets/oficina-cli-preview.png",
-        imageAlt: "Apresentação do Sistema de Gestão para Oficina Mecânica com uma prévia do terminal.",
-        problem: "Organizar em uma ferramenta única as rotinas de clientes, veículos, estoque, serviços, ordens de serviço e vendas.",
-        architecture: "Aplicação CLI em equipe com Python, MySQL e SQL; POO, CRUD, validações de dados, Soft Delete e colaboração via Git/GitHub.",
-        result: "Gestão integrada, relatórios gerenciais e de faturamento e geração de notas fiscais em .txt. Inclui validação de CPF e placas.",
-        badges: ["Python", "MySQL", "SQL", "POO", "CLI", "Git/GitHub"],
-        links: {
-          github: "https://github.com/Pedro-Vino/Oficina-CLI"
-        }
-      },
-      {
-        name: "SportAgora",
-        category: "Conclusão Técnico FIEBtech",
-        date: "Janeiro de 2023 – dezembro de 2025",
-        visual: "sport",
-        image: "./assets/sportagora-preview.png",
-        imageAlt: "Imagem de apresentação do projeto SportAgora e sua identidade visual.",
-        problem: "Facilitar a divulgação e a participação em eventos esportivos, da inscrição à compra de ingressos.",
-        architecture: "Plataforma web integrada a banco de dados, com eventos, inscrições, ingressos inteiros e meia-entrada e notificações por e-mail.",
-        result: "Atuação geral no projeto, com destaque para desenvolvimento front-end, UI/UX e colaboração com Git/GitHub.",
-        badges: ["HTML", "CSS", "JavaScript", "UI/UX", "Banco de Dados", "Git/GitHub"],
-        links: {}
-      }
-    ];
-
-    const stack = [
-      { title: "Front-end", items: ["HTML", "CSS", "JavaScript", "TypeScript", "Angular", "EJS", "UI/UX"] },
-      { title: "Back-end", items: ["Java", "Spring Boot", "Node.js", "Express.js", "Python", "C++"] },
-      { title: "Banco de Dados", items: ["MySQL", "PostgreSQL", "SQL", "Modelagem de dados"] },
-      { title: "Ferramentas & DevOps", items: ["Git", "GitHub", "CLI", "Bcrypt", "CRUD"] }
-    ];
-
-    const escapeHtml = (value) => String(value).replace(/[&<>"']/g, (character) => ({
-      "&": "&amp;",
-      "<": "&lt;",
-      ">": "&gt;",
-      '"': "&quot;",
-      "'": "&#39;"
-    })[character]);
-
-    document.querySelector("#credentials-list").innerHTML = credentials.map((item) => `
-      <article class="credential-card">
-        <div class="credential-topline"><span class="meta-tag">${escapeHtml(item.meta)}</span></div>
-        <h3>${escapeHtml(item.title)}</h3>
-        <p class="issuer">${escapeHtml(item.issuer)}</p>
-        <p>${escapeHtml(item.description)}</p>
-        ${item.validation ? `<span class="credential-code">Código de validação: ${escapeHtml(item.validation)}</span>` : ""}
-      </article>
-    `).join("");
-
-    const validWebUrl = (value) => {
-      try {
-        const url = new URL(value);
-        return url.protocol === "https:" || url.protocol === "http:" ? url.href : null;
-      } catch {
-        return null;
-      }
-    };
-
-    const projectLinkLabels = {
-      demo: "Acessar Demo",
-      github: "Código (GitHub)",
-      documentation: "Documentação Técnica"
-    };
-
-    const renderProjectLinks = (links) => Object.entries(projectLinkLabels)
-      .filter(([key]) => validWebUrl(links[key]))
-      .map(([key, label]) => `<a class="project-link" href="${escapeHtml(validWebUrl(links[key]))}" target="_blank" rel="noopener noreferrer">${label} <span aria-hidden="true">↗</span></a>`)
-      .join("");
-
-    const visualMarkup = (project) => `
-      <figure class="project-visual project-visual--${escapeHtml(project.visual)}">
-        <img src="${escapeHtml(project.image)}" alt="${escapeHtml(project.imageAlt)}" loading="lazy" decoding="async">
-      </figure>
-    `;
-
-    document.querySelector("#projects-grid").innerHTML = projects.map((project) => `
-      <article class="project-card">
-        ${visualMarkup(project)}
-        <div class="project-body">
-          <div class="project-meta"><span class="meta-tag">${escapeHtml(project.category)}</span></div>
-          <h3>${escapeHtml(project.name)}</h3>
-          <p class="project-date">${escapeHtml(project.date)}</p>
-          <div class="project-flow">
-            <div><strong>Problema</strong><p>${escapeHtml(project.problem)}</p></div>
-            <div><strong>Arquitetura</strong><p>${escapeHtml(project.architecture)}</p></div>
-            <div><strong>Resultado</strong><p>${escapeHtml(project.result)}</p></div>
-          </div>
-          <div class="badge-list" aria-label="Tecnologias utilizadas">
-            ${project.badges.slice(0, 6).map((badge) => `<span class="badge">${escapeHtml(badge)}</span>`).join("")}
-          </div>
-          <div class="project-links">${renderProjectLinks(project.links || {})}</div>
-        </div>
-      </article>
-    `).join("");
-
-    document.querySelector("#stack-grid").innerHTML = stack.map((group) => `
-      <article class="stack-group">
-        <h3>${escapeHtml(group.title)}</h3>
-        <div class="stack-items">${group.items.map((item) => `<span>${escapeHtml(item)}</span>`).join("")}</div>
-      </article>
-    `).join("");
-
-    const root = document.documentElement;
-    const themeToggle = document.querySelector(".theme-toggle");
-    const themeIcon = document.querySelector(".theme-icon");
-    const themeLabel = document.querySelector(".theme-label");
-
-    let savedTheme = null;
-    try {
-      savedTheme = localStorage.getItem("pedro-dev-theme");
-    } catch {
-      savedTheme = null;
-    }
-    const initialTheme = savedTheme === "light" || savedTheme === "dark"
-      ? savedTheme
-      : "dark";
-
-    const setTheme = (theme) => {
-      root.dataset.tema = theme === "dark" ? "escuro" : "claro";
-      const nextTheme = theme === "dark" ? "light" : "dark";
-      themeToggle.setAttribute("aria-label", `Mudar para tema ${nextTheme === "light" ? "claro" : "escuro"}`);
-      themeIcon.textContent = theme === "dark" ? "☼" : "☾";
-      themeLabel.textContent = `Tema ${nextTheme === "light" ? "claro" : "escuro"}`;
-      document.querySelector('meta[name="theme-color"]').content = theme === "dark" ? "#0a0047" : "#f5f6ff";
-    };
-
-    setTheme(initialTheme);
-    themeToggle.addEventListener("click", () => {
-      const nextTheme = root.dataset.tema === "escuro" ? "light" : "dark";
-      setTheme(nextTheme);
-      try {
-        localStorage.setItem("pedro-dev-theme", nextTheme);
-      } catch {
-        // A preferência continua ativa nesta página mesmo se o navegador bloquear o armazenamento.
-      }
-    });
-
-    const menuToggle = document.querySelector(".menu-toggle");
-    const primaryNav = document.querySelector("#primary-nav");
-    const closeMenu = () => {
-      primaryNav.classList.remove("is-open");
-      menuToggle.setAttribute("aria-expanded", "false");
-      menuToggle.setAttribute("aria-label", "Abrir menu");
-    };
-
-    menuToggle.addEventListener("click", () => {
-      const isOpen = menuToggle.getAttribute("aria-expanded") === "true";
-      menuToggle.setAttribute("aria-expanded", String(!isOpen));
-      menuToggle.setAttribute("aria-label", isOpen ? "Abrir menu" : "Fechar menu");
-      primaryNav.classList.toggle("is-open", !isOpen);
-    });
-    primaryNav.addEventListener("click", (event) => {
-      if (event.target instanceof HTMLAnchorElement) closeMenu();
-    });
-    document.addEventListener("keydown", (event) => {
-      if (event.key === "Escape") closeMenu();
-    });
-
-    const email = "pedro.vinisillva@gmail.com";
-    const copyButton = document.querySelector(".copy-button");
-    const copyFeedback = document.querySelector(".copy-feedback");
-    const feedbackDialog = document.querySelector("#feedback-dialog");
-    const dialogMessage = document.querySelector("#dialog-message");
-
-    const showSystemDialog = (message) => {
-      dialogMessage.textContent = message;
-      if (!feedbackDialog.open) feedbackDialog.showModal();
-    };
-
-    document.querySelectorAll("[data-dialog-close]").forEach((button) => {
-      button.addEventListener("click", () => feedbackDialog.close());
-    });
-    feedbackDialog.addEventListener("click", (event) => {
-      if (event.target === feedbackDialog) feedbackDialog.close();
-    });
-
-    copyButton.addEventListener("click", async () => {
-      try {
-        await navigator.clipboard.writeText(email);
-        copyFeedback.textContent = "Copiado!";
-        showSystemDialog("E-mail copiado!");
-      } catch {
-        copyFeedback.textContent = "Não foi possível copiar. Selecione o e-mail ao lado.";
-        showSystemDialog(copyFeedback.textContent);
-      }
-    });
-
-    const startButton = document.querySelector(".start-button");
-    const startMenu = document.querySelector("#start-menu");
-    const trayStatus = document.querySelector(".tray-status");
-    const taskTabs = [...document.querySelectorAll(".task-tab")];
-    const retroWindows = [...document.querySelectorAll(".retro-window")];
-
-    const closeStartMenu = () => {
-      startMenu.hidden = true;
-      startButton.setAttribute("aria-expanded", "false");
-    };
-
-    const syncTaskTab = (windowElement) => {
-      const tab = taskTabs.find((item) => item.dataset.windowTarget === windowElement.id);
-      if (!tab) return;
-      tab.classList.toggle("is-minimized", windowElement.classList.contains("is-minimized"));
-      tab.classList.toggle("is-closed", windowElement.classList.contains("is-closed"));
-    };
-
-    const restoreWindow = (id, shouldScroll = true) => {
-      const windowElement = document.getElementById(id);
-      if (!windowElement || !windowElement.classList.contains("retro-window")) return;
-      windowElement.classList.remove("is-minimized", "is-closed");
-      const state = windowElement.querySelector(".window-state");
-      if (state) state.textContent = "";
-      syncTaskTab(windowElement);
-      if (shouldScroll) {
-        windowElement.scrollIntoView({
-          behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth",
-          block: "start"
-        });
-      }
-    };
-
-    startButton.addEventListener("click", () => {
-      startMenu.hidden = !startMenu.hidden;
-      startButton.setAttribute("aria-expanded", String(!startMenu.hidden));
-      if (!startMenu.hidden) playWindowSound();
-    });
-
-    taskTabs.forEach((tab) => {
-      tab.addEventListener("click", () => {
-        closeStartMenu();
-        restoreWindow(tab.dataset.windowTarget);
-        playWindowSound();
-      });
-    });
-
-    document.querySelectorAll('a[href^="#"]').forEach((link) => {
-      link.addEventListener("click", () => {
-        const target = document.getElementById(link.getAttribute("href").slice(1));
-        if (target && target.classList.contains("retro-window")) restoreWindow(target.id, false);
-        if (startMenu.contains(link)) closeStartMenu();
-        closeMenu();
-      });
-    });
-
-    document.addEventListener("pointerdown", (event) => {
-      if (!startMenu.hidden && !startMenu.contains(event.target) && !startButton.contains(event.target)) {
-        closeStartMenu();
-      }
-    });
-
-    document.querySelectorAll("[data-window-action]").forEach((button) => {
-      button.addEventListener("click", () => {
-        const windowElement = document.getElementById(button.dataset.windowTarget);
-        if (!windowElement) return;
-        const state = windowElement.querySelector(".window-state");
-        const action = button.dataset.windowAction;
-
-        if (action === "minimize") {
-          if (windowElement.classList.contains("is-closed")) return;
-          const minimized = windowElement.classList.toggle("is-minimized");
-          if (state) state.textContent = minimized ? "minimizada" : "";
-        } else if (action === "close") {
-          windowElement.classList.remove("is-minimized", "is-maximized");
-          windowElement.classList.add("is-closed");
-          if (state) state.textContent = "fechada · restaure pela barra de tarefas";
-          windowElement.querySelector('[data-window-action="maximize"]')?.setAttribute("aria-pressed", "false");
-          document.body.classList.remove("window-maximized");
-        } else if (action === "maximize") {
-          if (windowElement.classList.contains("is-closed")) restoreWindow(windowElement.id, false);
-          const maximize = !windowElement.classList.contains("is-maximized");
-          retroWindows.forEach((item) => {
-            if (item.classList.contains("is-maximized")) {
-              item.classList.remove("is-maximized");
-              const itemState = item.querySelector(".window-state");
-              if (itemState?.textContent === "maximizada") itemState.textContent = "";
-            }
-            item.querySelector('[data-window-action="maximize"]')?.setAttribute("aria-pressed", "false");
-          });
-          windowElement.classList.toggle("is-maximized", maximize);
-          document.body.classList.toggle("window-maximized", maximize);
-          if (state) state.textContent = maximize ? "maximizada" : "";
-          button.setAttribute("aria-pressed", String(maximize));
-          playWindowSound();
-        }
-
-        syncTaskTab(windowElement);
-      });
-    });
-
-    const observerRatios = new Map();
-    const updateActiveWindow = () => {
-      let activeId = null;
-      let highestRatio = 0;
-      observerRatios.forEach((ratio, id) => {
-        if (ratio > highestRatio) {
-          activeId = id;
-          highestRatio = ratio;
-        }
-      });
-      taskTabs.forEach((tab) => {
-        const active = tab.dataset.windowTarget === activeId;
-        tab.classList.toggle("is-active", active);
-        if (active) tab.setAttribute("aria-current", "location");
-        else tab.removeAttribute("aria-current");
-      });
-    };
-
-    const windowObserver = new IntersectionObserver((entries) => {
-      entries.forEach((entry) => {
-        observerRatios.set(entry.target.id, entry.isIntersecting ? entry.intersectionRatio : 0);
-        if (entry.isIntersecting) {
-          entry.target.classList.add("window-entered");
-        }
-      });
-      updateActiveWindow();
-    }, { threshold: [0.15, 0.35, 0.6], rootMargin: "0px 0px -66px 0px" });
-
-    retroWindows.forEach((windowElement) => windowObserver.observe(windowElement));
-
-    const clock = document.querySelector("#system-clock");
-    const updateClock = () => {
-      const now = new Date();
-      clock.textContent = new Intl.DateTimeFormat("pt-BR", {
-        hour: "2-digit",
-        minute: "2-digit"
-      }).format(now);
-      clock.dateTime = now.toISOString();
-      clock.setAttribute("aria-label", new Intl.DateTimeFormat("pt-BR", {
-        dateStyle: "full",
-        timeStyle: "short"
-      }).format(now));
-    };
-
-    updateClock();
-    window.setInterval(updateClock, 1000);
-
-    let audioContext = null;
-    let soundEnabled = false;
-    let dialupTimer = 0;
-    const activeOscillators = new Set();
-    const sfxToggle = document.querySelector(".sfx-toggle");
-    const dialupToggle = document.querySelector(".dialup-toggle");
-
-    const playTone = (frequency, delay, duration, volume = 0.012, type = "sine", endFrequency = frequency) => {
-      if (!soundEnabled || !audioContext) return;
-      const startAt = audioContext.currentTime + delay;
-      const oscillator = audioContext.createOscillator();
-      const envelope = audioContext.createGain();
-      oscillator.type = type;
-      oscillator.frequency.setValueAtTime(frequency, startAt);
-      oscillator.frequency.exponentialRampToValueAtTime(Math.max(1, endFrequency), startAt + duration);
-      envelope.gain.setValueAtTime(0.0001, startAt);
-      envelope.gain.linearRampToValueAtTime(volume, startAt + 0.012);
-      envelope.gain.exponentialRampToValueAtTime(0.0001, startAt + duration);
-      oscillator.connect(envelope);
-      envelope.connect(audioContext.destination);
-      oscillator.onended = () => activeOscillators.delete(oscillator);
-      activeOscillators.add(oscillator);
-      oscillator.start(startAt);
-      oscillator.stop(startAt + duration + 0.02);
-    };
-
-    const playClickSound = () => playTone(740, 0, 0.035, 0.009, "square", 560);
-    const playWindowSound = () => {
-      playTone(440, 0, 0.08, 0.012);
-      playTone(660, 0.055, 0.11, 0.01);
-    };
-
-    const stopAllSounds = () => {
-      activeOscillators.forEach((oscillator) => {
-        try {
-          oscillator.stop();
-        } catch {
-          activeOscillators.delete(oscillator);
-        }
-      });
-    };
-
-    sfxToggle.addEventListener("click", async () => {
-      if (soundEnabled) {
-        soundEnabled = false;
-        stopAllSounds();
-        window.clearTimeout(dialupTimer);
-        sfxToggle.textContent = "Som: OFF";
-        sfxToggle.setAttribute("aria-pressed", "false");
-        sfxToggle.setAttribute("aria-label", "Ativar sons retrô");
-        trayStatus.textContent = "Sons desligados";
-        return;
-      }
-
-      const AudioContextConstructor = window.AudioContext || window.webkitAudioContext;
-      if (!AudioContextConstructor) {
-        trayStatus.textContent = "Áudio indisponível neste navegador";
-        return;
-      }
-
-      try {
-        audioContext = audioContext || new AudioContextConstructor();
-        await audioContext.resume();
-        soundEnabled = true;
-        sfxToggle.textContent = "Som: ON";
-        sfxToggle.setAttribute("aria-pressed", "true");
-        sfxToggle.setAttribute("aria-label", "Desativar sons retrô");
-        trayStatus.textContent = "Sons ligados";
-        playClickSound();
-      } catch {
-        soundEnabled = false;
-        trayStatus.textContent = "Não foi possível iniciar o áudio";
-      }
-    });
-
-    dialupToggle.addEventListener("click", () => {
-      if (!soundEnabled) {
-        trayStatus.textContent = "Ative Som: ON para ouvir a conexão";
-        return;
-      }
-
-      trayStatus.textContent = "Discando para 56k...";
-      [350, 440, 620, 960, 1260, 1580, 1940, 2280, 1120].forEach((frequency, index) => {
-        playTone(frequency, index * 0.22, 0.2, 0.008, index < 2 ? "sine" : "sawtooth", frequency * (index % 2 ? 1.03 : 0.97));
-      });
-      window.clearTimeout(dialupTimer);
-      dialupTimer = window.setTimeout(() => {
-        trayStatus.textContent = "Conexão 56k simulada";
-      }, 2100);
-    });
-
-    document.addEventListener("click", (event) => {
-      if (!soundEnabled || !(event.target instanceof Element)) return;
-      if (event.target.closest(".sfx-toggle, .dialup-toggle, [data-window-action]")) return;
-      if (event.target.closest("button, a")) playClickSound();
-    });
-
-    document.addEventListener("keydown", (event) => {
-      if (event.key !== "Escape") return;
-      closeStartMenu();
-      retroWindows.forEach((windowElement) => {
-        if (windowElement.classList.contains("is-maximized")) {
-          windowElement.classList.remove("is-maximized");
-          const state = windowElement.querySelector(".window-state");
-          if (state?.textContent === "maximizada") state.textContent = "";
-          windowElement.querySelector('[data-window-action="maximize"]')?.setAttribute("aria-pressed", "false");
-          document.body.classList.remove("window-maximized");
-        }
-      });
-    });
-  </script>
 </body>
 </html>
